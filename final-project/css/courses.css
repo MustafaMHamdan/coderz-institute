@@ -1,0 +1,33 @@
+.anchor-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block-end: 32px;
+}
+
+.anchor-pill {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-main);
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.anchor-pill:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.track-count {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.courses-section-first {
+  padding-block-start: 0;
+}

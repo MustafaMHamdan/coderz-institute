@@ -1,0 +1,188 @@
+.schedule-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Scrollable Sessions Box */
+.sessions-box {
+  height: 440px;
+  overflow: auto;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+
+.sessions-sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background-color: var(--color-dark);
+  color: var(--color-surface);
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sessions-sticky-header h2 {
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.session-row {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 20px;
+  padding: 24px;
+  border-block-end: 1px solid var(--color-border);
+}
+
+.session-row:last-child {
+  border-block-end: none;
+}
+
+.session-time-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.session-day {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.session-hour {
+  font-size: 20px;
+  font-weight: 700;
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: start;
+}
+
+.session-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-block: 8px;
+}
+
+.session-desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-block-end: 8px;
+}
+
+.session-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.session-link:hover {
+  text-decoration: underline;
+}
+
+/* Reminder Aside Card */
+.reminder-card h2 {
+  font-size: 20px;
+  margin-block: 12px;
+}
+
+.reminder-card p {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  margin-block-end: 20px;
+}
+
+.reminder-card .btn {
+  width: 100%;
+}
+
+.reminder-contact {
+  display: block;
+  text-align: center;
+  margin-block-start: 16px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.reminder-contact:hover {
+  text-decoration: underline;
+}
+
+/* Horizontal Scroll Weekly Table */
+.table-wrapper {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow-x: auto;
+}
+
+.table-caption-bar {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  padding: 16px 20px;
+  text-align: start;
+}
+
+.weekly-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: start;
+}
+
+.weekly-table th {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 16px 20px;
+  border-block-start: 1px solid var(--color-border);
+}
+
+.weekly-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  border-block-start: 1px solid var(--color-border);
+}
+
+.table-time {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-weight: 700;
+}
+
+/* Tablet: 640px - 1023px */
+@media (max-width: 1023px) {
+  .schedule-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* Mobile: 639px and below */
+@media (max-width: 639px) {
+  .sessions-box {
+    height: 400px;
+  }
+  .sessions-sticky-header {
+    padding: 16px;
+  }
+  .sessions-sticky-header h2 {
+    font-size: 18px;
+  }
+  .session-row {
+    grid-template-columns: 68px 1fr;
+    gap: 12px;
+    padding: 20px;
+  }
+  .session-title {
+    font-size: 16px;
+  }
+}
